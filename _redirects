@@ -1,0 +1,2 @@
+# Redirecionar /obrigado para thank-you.html
+/obrigado /thank-you.html 200
